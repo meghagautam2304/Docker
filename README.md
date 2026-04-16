@@ -1,8 +1,4 @@
-# 🐳 Docker Installation & Commands Guide
-
----
-
-## 💻 Installing Docker on Windows
+### 💻 Installing Docker on Windows
 
 ### Step 1: Open official website
 https://docs.docker.com/docker-for-windows/install
@@ -21,38 +17,26 @@ https://docs.docker.com/docker-for-windows/install
 
 ---
 
-## ⚠️ Note
-
-Docker for Windows can be installed only on:
-- Windows 10 Pro (64-bit)  
-- Windows Server 2016  
-
----
-
-# 📦 Docker Basics
-
----
-
-## 🔹 Docker Image
+### 🔹 Docker Image
 - An image is a collection of **binaries and libraries (bin/lib)** required for an application  
 
 ---
 
-## 🔹 Docker Container
+### 🔹 Docker Container
 - A running instance of an image is called a **container**  
 - Multiple containers can be created from one image  
 - Docker images are stored on **Docker Hub (hub.docker.com)**  
 
 ---
 
-## 🔹 Docker Client
+### 🔹 Docker Client
 - Interface to run Docker commands  
 - Example: **Linux terminal / PowerShell**  
 - Sends commands to Docker Daemon  
 
 ---
 
-## 🔹 Docker Daemon
+### 🔹 Docker Daemon
 - Background process of Docker  
 - Receives commands from client  
 - Interacts with:
@@ -62,7 +46,7 @@ Docker for Windows can be installed only on:
 
 ---
 
-## 🔹 Docker Registry
+### 🔹 Docker Registry
 - Cloud storage for Docker images  
 
 ### Types:
@@ -76,18 +60,11 @@ Docker for Windows can be installed only on:
 
 ---
 
-## 🔹 Docker Host
+### 🔹 Docker Host
 - The machine where Docker is installed  
 - All containers run on this system  
 
 ---
-
-# ⚙️ Important Docker Commands
-
----
-
-## 🖼️ Working with Docker Images
-
 1. View images
 ```bash
 docker images
